@@ -1,0 +1,6 @@
+{
+  "name": "Hidup di Jalan Jakarta — Game Platform & GDD",
+  "description": "Game architecture analysis, social retention blueprint, global leaderboards, and interactive endless traffic runner prototype for Hidup di Jalan Jakarta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
